@@ -1,0 +1,7 @@
+[package]
+name = "bio_gpu_utils"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bio_gpu_types = { path = "../bio_gpu_types" }

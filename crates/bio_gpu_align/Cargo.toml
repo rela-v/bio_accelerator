@@ -1,0 +1,8 @@
+[package]
+name = "bio_gpu_align"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bio_gpu_types = { path = "../bio_gpu_types" }
+bio_gpu_utils = { path = "../bio_gpu_utils" }

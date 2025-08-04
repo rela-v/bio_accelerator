@@ -1,0 +1,9 @@
+[package]
+name = "bio_gpu_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bio_gpu_kmer = { path = "../bio_gpu_kmer" }
+bio_gpu_align = { path = "../bio_gpu_align" }
+clap = { version = "4", features = ["derive"] }

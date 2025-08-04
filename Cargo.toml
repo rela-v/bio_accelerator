@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "crates/bio_gpu_types",
+    "crates/bio_gpu_utils",
+    "crates/bio_gpu_kmer",
+    "crates/bio_gpu_align",
+    "crates/bio_gpu_cli",
+]
+resolver = "2"
